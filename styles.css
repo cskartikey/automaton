@@ -1,0 +1,24 @@
+#container-of-dots {
+  width: 70vw;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  user-select: none;
+}
+
+.the-dot {
+  font-size: xx-large;
+  padding: 10px;
+  border: 2px black solid;
+}
+
+.i-command-thee-to-be-neither-democrat-nor-republican-but-a-moderate-and-on-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.clicked {
+  background: black;
+}
