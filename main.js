@@ -1,14 +1,14 @@
-const dotCount = 1000;
+const COLS = 50;
+const ROWS = 10;
+
 let isDragging = false;
 
 function initGrid() {
   const dotContainer = document.getElementById("container-of-dots");
-  dotContainer.append();
-  for (let i = 0; i < dotCount; i++) {
+  for (let i = 0; i < COLS * ROWS; i++) {
     const element = document.createElement("div");
-    // element.textContent = i+1;
-    element.classList = "the-dot";
-    dotContainer.append(element);
+    element.classList.add("the-dot");
+    dotContainer.appendChild(element);
   }
 }
 
@@ -28,3 +28,9 @@ document.addEventListener("mousemove", (e) => {
   if (isDragging) paintIfDot(e);
 });
 document.addEventListener("mouseup", () => (isDragging = false));
+
+
+// born
+// live == 3
+// // dies
+// neighbour < 2 or neighbour > 3
